@@ -1,0 +1,27 @@
+FEATURE SELECTION REPORT USING INFORMATION VALUE
+==================================================
+
+Dataset: (10171, 14)
+Target variable: CUSTOMER_SEGMENT
+Total features analyzed: 13
+
+FEATURE RECOMMENDATIONS:
+Strong/Very Strong features: 13
+Medium features: 0
+Weak features: 0
+Not predictive features: 0
+
+SELECTED FEATURES FOR MODELING:
+- OCCUPATION_TYPE (IV: 53.7223, Very strong)
+- CNT_CHILDREN_OPTIMAL_BINNED (IV: 20.9652, Very strong)
+- CNT_FAM_MEMBERS_OPTIMAL_BINNED (IV: 20.8487, Very strong)
+- NAME_INCOME_TYPE (IV: 18.9463, Very strong)
+- NAME_EDUCATION_TYPE (IV: 18.0122, Very strong)
+- AMT_INCOME_TOTAL_OPTIMAL_BINNED (IV: 15.5252, Very strong)
+- AGE_YEARS_OPTIMAL_BINNED (IV: 15.2557, Very strong)
+- EMPLOYMENT_YEARS_OPTIMAL_BINNED (IV: 14.1680, Very strong)
+- NAME_HOUSING_TYPE (IV: 13.1540, Very strong)
+- NAME_FAMILY_STATUS (IV: 11.6092, Very strong)
+- FLAG_OWN_CAR (IV: 4.8254, Very strong)
+- CODE_GENDER (IV: 4.7663, Very strong)
+- FLAG_OWN_REALTY (IV: 4.7062, Very strong)
